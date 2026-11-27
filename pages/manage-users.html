@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manage Users - PlateShare</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/admin.css">
+</head>
+<body data-role="admin" data-page="manage-users">
+<div class="layout"><aside class="sidebar" id="sidebar"></aside><main class="content"><div class="page-head"><h1>Manage Users</h1></div>
+<div class="filters"><input type="text" id="search" placeholder="Search name or email">
+<select id="roleFilter"><option value="all">All roles</option><option value="donor">Donor</option><option value="ngo">NGO</option><option value="driver">Driver</option></select>
+<select id="statusFilter"><option value="all">All statuses</option><option value="pending">Pending</option><option value="approved">Approved</option><option value="rejected">Rejected</option></select></div>
+<div class="table-wrap"><table><thead><tr><th>Name</th><th>Email</th><th>Role</th><th>Status</th><th>Action</th></tr></thead><tbody id="usersBody"></tbody></table></div></main></div>
+<script src="../js/storage.js"></script><script src="../js/validation.js"></script><script src="../js/ui.js"></script><script src="../js/main.js"></script><script src="../js/admin.js"></script>
+</body>
+</html>

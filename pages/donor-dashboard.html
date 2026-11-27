@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Donor Dashboard - PlateShare</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/donor.css">
+</head>
+<body data-role="donor" data-page="donor-dashboard">
+<div class="layout"><aside class="sidebar" id="sidebar"></aside><main class="content"><div class="page-head"><h1>Welcome, <span id="userName">Donor</span></h1><a class="btn" href="add-listing.html">+ Add New Listing</a></div>
+<div class="stats"><div class="card stat"><div class="label">Total Listings</div><div class="value" id="statTotal">0</div></div><div class="card stat"><div class="label">Active Listings</div><div class="value" id="statActive">0</div></div><div class="card stat"><div class="label">Claimed Listings</div><div class="value" id="statClaimed">0</div></div><div class="card stat"><div class="label">Expired Listings</div><div class="value" id="statExpired">0</div></div></div>
+<h3>My Recent Listings</h3><br><div class="table-wrap"><table><thead><tr><th>Food</th><th>Quantity</th><th>Expiry</th><th>Status</th><th>Action</th></tr></thead><tbody id="recentBody"></tbody></table></div></main></div>
+<script src="../js/storage.js"></script><script src="../js/validation.js"></script><script src="../js/ui.js"></script><script src="../js/main.js"></script><script src="../js/donor.js"></script>
+</body>
+</html>
